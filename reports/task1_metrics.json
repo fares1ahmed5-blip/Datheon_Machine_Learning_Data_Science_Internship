@@ -1,0 +1,45 @@
+{
+  "task": "Task 1 \u2014 Multi-Class Benchmark Classification Pipeline (Iris)",
+  "dataset": "data/iris.csv",
+  "rows": 150,
+  "features": [
+    "sepal_length",
+    "sepal_width",
+    "petal_length",
+    "petal_width"
+  ],
+  "test_size": 0.2,
+  "random_state": 42,
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9333,
+      "precision_macro": 0.9333,
+      "recall_macro": 0.9333,
+      "f1_macro": 0.9333
+    },
+    {
+      "model": "Decision Tree",
+      "accuracy": 0.9333,
+      "precision_macro": 0.9333,
+      "recall_macro": 0.9333,
+      "f1_macro": 0.9333
+    }
+  ],
+  "cv_5fold_on_train": [
+    {
+      "model": "Logistic Regression",
+      "cv_accuracy_mean": 0.9583,
+      "cv_accuracy_std": 0.0264,
+      "cv_f1_macro_mean": 0.958,
+      "cv_f1_macro_std": 0.0268
+    },
+    {
+      "model": "Decision Tree",
+      "cv_accuracy_mean": 0.9417,
+      "cv_accuracy_std": 0.0204,
+      "cv_f1_macro_mean": 0.941,
+      "cv_f1_macro_std": 0.021
+    }
+  ]
+}
