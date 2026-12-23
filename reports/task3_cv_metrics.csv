@@ -1,0 +1,5 @@
+model,cv_roc_auc_mean,cv_roc_auc_std
+RandomForest + class_weight,0.8407,0.0053
+RandomForest + SMOTE,0.8371,0.0087
+XGBoost + scale_pos_weight,0.8431,0.0045
+XGBoost + SMOTE,0.8413,0.0071

@@ -1,0 +1,66 @@
+{
+  "task": "Task 3 \u2014 Predictive Customer Churn Classifier (Random Forest & XGBoost)",
+  "dataset": "data/telco_churn.csv",
+  "rows_after_cleaning": 7032,
+  "churn_rate": 0.2658,
+  "test_size": 0.2,
+  "random_state": 42,
+  "scale_pos_weight": 2.7625,
+  "cv_roc_auc": [
+    {
+      "model": "RandomForest + class_weight",
+      "cv_roc_auc_mean": 0.8407,
+      "cv_roc_auc_std": 0.0053
+    },
+    {
+      "model": "RandomForest + SMOTE",
+      "cv_roc_auc_mean": 0.8371,
+      "cv_roc_auc_std": 0.0087
+    },
+    {
+      "model": "XGBoost + scale_pos_weight",
+      "cv_roc_auc_mean": 0.8431,
+      "cv_roc_auc_std": 0.0045
+    },
+    {
+      "model": "XGBoost + SMOTE",
+      "cv_roc_auc_mean": 0.8413,
+      "cv_roc_auc_std": 0.0071
+    }
+  ],
+  "holdout": [
+    {
+      "model": "RandomForest + class_weight",
+      "roc_auc": 0.8256,
+      "accuracy": 0.7697,
+      "churn_precision": 0.5595,
+      "churn_recall": 0.6283,
+      "churn_f1": 0.5919
+    },
+    {
+      "model": "RandomForest + SMOTE",
+      "roc_auc": 0.8238,
+      "accuracy": 0.7754,
+      "churn_precision": 0.5721,
+      "churn_recall": 0.615,
+      "churn_f1": 0.5928
+    },
+    {
+      "model": "XGBoost + scale_pos_weight",
+      "roc_auc": 0.828,
+      "accuracy": 0.7427,
+      "churn_precision": 0.5107,
+      "churn_recall": 0.7647,
+      "churn_f1": 0.6124
+    },
+    {
+      "model": "XGBoost + SMOTE",
+      "roc_auc": 0.8305,
+      "accuracy": 0.7818,
+      "churn_precision": 0.5861,
+      "churn_recall": 0.6096,
+      "churn_f1": 0.5976
+    }
+  ],
+  "best_model": "XGBoost + SMOTE"
+}
