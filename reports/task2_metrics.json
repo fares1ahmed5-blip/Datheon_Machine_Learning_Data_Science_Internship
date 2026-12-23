@@ -1,0 +1,43 @@
+{
+  "task": "Task 2 \u2014 Real Estate Housing Price Prediction (Ridge & Lasso)",
+  "dataset": "data/housing.csv",
+  "rows": 20640,
+  "test_size": 0.2,
+  "random_state": 42,
+  "alphas_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "best_model": "Lasso (L1)",
+  "models": [
+    {
+      "model": "OLS",
+      "best_alpha": 0.0,
+      "cv_rmse": NaN,
+      "test_rmse": 72440.218,
+      "test_mae": 50821.79,
+      "test_r2": 0.6
+    },
+    {
+      "model": "Ridge (L2)",
+      "best_alpha": 1.0,
+      "cv_rmse": 67797.926,
+      "test_rmse": 72446.455,
+      "test_mae": 50827.382,
+      "test_r2": 0.599
+    },
+    {
+      "model": "Lasso (L1)",
+      "best_alpha": 100.0,
+      "cv_rmse": 67799.133,
+      "test_rmse": 72389.761,
+      "test_mae": 50777.782,
+      "test_r2": 0.6
+    }
+  ],
+  "target_ceiling": 500001.0
+}
